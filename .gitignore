@@ -1,0 +1,32 @@
+# Ignore dataset folders
+data/
+Feature/
+features/
+prepared/
+__MACOSX/
+*.zip
+*.npy
+*.jpg
+*.jpeg
+*.png
+*.txt
+
+# Python cache and environment files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Logs and outputs
+runs/
+logs/
+outputs/
